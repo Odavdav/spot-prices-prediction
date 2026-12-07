@@ -436,5 +436,5 @@ results/          metrics, tests and figures (versioned)
 
 ## Acknowledgements
 
-Code was developed with the help of Claude (Anthropic), used as an AI coding assistant.
+Code was co-developed with the help of Claude (Anthropic), used as an AI coding assistant.
 Research design, data choices and interpretation of the results are my own.
